@@ -3,7 +3,7 @@
 [Typst](https://typst.app/) で書かれた、日本語の履歴書テンプレート。
 
 > [!TIP]
-> [Typfill](https://typfill.ryota2357.com/resume) からブラウザ上でフォーム入力形式で試せます（入力内容はすべてブラウザ内で処理され、外部に送信されません）。
+> https://typfill.ryota2357.com/resume からブラウザ上でフォーム入力形式で試せます（入力内容はすべてブラウザ内で処理され、外部に送信されません）。
 
 ## 参考
 
